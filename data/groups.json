@@ -1,5 +1,24 @@
 [
   {
+    "id": "affiliate-marketing-niche-sites-hub-discord-17",
+    "title": "Digital Marketing Community Discord",
+    "platform": "Discord",
+    "category": "Marketing Hub",
+    "memberCount": "45,000+ members",
+    "description": "Collaborative server for digital marketers, sharing offer tear-downs, landing page builders, and tracking tools.",
+    "joinUrl": "https://discord.gg/marketing",
+    "tags": [
+      "marketing",
+      "discord",
+      "funnels",
+      "tracking"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "affiliate-marketing-niche-sites-hub-discord-16",
     "title": "Media Buyers Global Discord Server",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1195,24 +1214,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "affiliate-marketing-niche-sites-hub-discord-17",
-    "title": "Digital Marketing Community Discord",
-    "platform": "Discord",
-    "category": "Marketing Hub",
-    "memberCount": "45,000+ members",
-    "description": "Collaborative server for digital marketers, sharing offer tear-downs, landing page builders, and tracking tools.",
-    "joinUrl": "https://discord.gg/marketing",
-    "tags": [
-      "marketing",
-      "discord",
-      "funnels",
-      "tracking"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "affiliate-marketing-niche-sites-hub-discord-19",
